@@ -20,12 +20,27 @@ Olist is a Brazilian online marketplace. This project takes its real public data
 - **27** states and **4,118** cities covered
 - **$154.10** average order value, **24.88%** YoY growth
 
+## At a glance
+
+<div align="center">
+  <img src="insights.svg" alt="Headline metrics and chart" width="100%"/>
+</div>
+
+
 ## How it was built
 
 1. **Power Query** - cleaned and shaped the raw Olist tables (orders, order items, customers, sellers, products, payments, reviews, geolocation), fixed types, removed inconsistencies, appended and merged sources.
 2. **Data modeling** - a star schema connecting fact orders to customer, product, seller, date and geography dimensions.
 3. **DAX** - the KPI layer: total sales, orders, AOV, YoY %, freight revenue, delivery days, review averages and more.
 4. **Dashboard design** - a four-page report with a consistent Olist-branded theme and cross-filtering throughout.
+
+## The dashboard in motion
+
+<div align="center">
+  <img src="demo.gif" alt="Animated tour of every dashboard page" width="100%"/>
+</div>
+
+*An animated pass through every page - each one is broken down in detail below.*
 
 ## The dashboard, page by page
 
