@@ -34,6 +34,14 @@ Olist is a Brazilian online marketplace. This project takes its real public data
 3. **DAX** - the KPI layer: total sales, orders, AOV, YoY %, freight revenue, delivery days, review averages and more.
 4. **Dashboard design** - a four-page report with a consistent Olist-branded theme and cross-filtering throughout.
 
+## The dashboard in motion
+
+<div align="center">
+  <img src="demo.gif" alt="Animated dashboard walkthrough" width="100%"/>
+</div>
+
+*An animated pass through every page - each one is broken down in detail below.*
+
 ## The dashboard, page by page
 
 ### 1. Overview - Summary & Overall Performance
