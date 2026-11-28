@@ -1,0 +1,40 @@
+<svg width="1200" height="220" viewBox="0 0 1200 220" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#0a1628"/>
+      <stop offset="1" stop-color="#12263f"/>
+    </linearGradient>
+    <linearGradient id="bar" x1="0" y1="1" x2="0" y2="0">
+      <stop offset="0" stop-color="#b8860b"/>
+      <stop offset="1" stop-color="#e8b949"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="220" rx="14" fill="url(#bg)"/>
+  <g>
+    <rect x="60" y="150" width="34" height="40" rx="4" fill="url(#bar)">
+      <animate attributeName="height" values="0;40" dur="0.7s" begin="0.1s" fill="freeze" calcMode="spline" keySplines="0.25 0.1 0.25 1"/>
+      <animate attributeName="y" values="190;150" dur="0.7s" begin="0.1s" fill="freeze" calcMode="spline" keySplines="0.25 0.1 0.25 1"/>
+    </rect>
+    <rect x="106" y="120" width="34" height="70" rx="4" fill="url(#bar)">
+      <animate attributeName="height" values="0;70" dur="0.7s" begin="0.25s" fill="freeze" calcMode="spline" keySplines="0.25 0.1 0.25 1"/>
+      <animate attributeName="y" values="190;120" dur="0.7s" begin="0.25s" fill="freeze" calcMode="spline" keySplines="0.25 0.1 0.25 1"/>
+    </rect>
+    <rect x="152" y="90" width="34" height="100" rx="4" fill="url(#bar)">
+      <animate attributeName="height" values="0;100" dur="0.7s" begin="0.4s" fill="freeze" calcMode="spline" keySplines="0.25 0.1 0.25 1"/>
+      <animate attributeName="y" values="190;90" dur="0.7s" begin="0.4s" fill="freeze" calcMode="spline" keySplines="0.25 0.1 0.25 1"/>
+    </rect>
+    <rect x="198" y="58" width="34" height="132" rx="4" fill="url(#bar)">
+      <animate attributeName="height" values="0;132" dur="0.7s" begin="0.55s" fill="freeze" calcMode="spline" keySplines="0.25 0.1 0.25 1"/>
+      <animate attributeName="y" values="190;58" dur="0.7s" begin="0.55s" fill="freeze" calcMode="spline" keySplines="0.25 0.1 0.25 1"/>
+    </rect>
+    <polyline points="77,140 123,110 169,80 215,46" fill="none" stroke="#2dd4bf" stroke-width="3" stroke-linecap="round" stroke-dasharray="300" stroke-dashoffset="300">
+      <animate attributeName="stroke-dashoffset" values="300;0" dur="1.2s" begin="0.9s" fill="freeze"/>
+    </polyline>
+    <circle cx="215" cy="46" r="5" fill="#2dd4bf">
+      <animate attributeName="opacity" values="0;1" dur="0.3s" begin="2s" fill="freeze"/>
+    </circle>
+  </g>
+  <text x="280" y="100" font-family="Segoe UI, Arial, sans-serif" font-size="44" font-weight="700" fill="#e8b949">Olist Store Analytics</text>
+  <text x="282" y="140" font-family="Segoe UI, Arial, sans-serif" font-size="20" fill="#94a3b8">End-to-end e-commerce business intelligence in Power BI</text>
+  <text x="282" y="170" font-family="Segoe UI, Arial, sans-serif" font-size="16" fill="#2dd4bf">$14M sales analyzed  |  113K orders  |  4 dashboard pages</text>
+</svg>
