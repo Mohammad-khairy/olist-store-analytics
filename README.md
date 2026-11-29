@@ -80,7 +80,7 @@ What sells and how people pay: 33K products in 73 categories with an average rev
 
 The complete 15-page project write-up, from brief to data model to design decisions:
 
-📄 **[Open the full case study (PDF)](case-study.pdf)**
+📄 **[Open the full case study (PDF)](https://mohammad-khairy.github.io/portfolio/media/37-olist-case-study.pdf)**
 
 ## Dataset
 
