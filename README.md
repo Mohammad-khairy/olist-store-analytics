@@ -80,9 +80,7 @@ What sells and how people pay: 33K products in 73 categories with an average rev
 
 The complete 15-page project write-up, from brief to data model to design decisions:
 
-<div align="center">
-  <img src="case-study.jpg" width="100%"/>
-</div>
+📄 **[Open the full case study (PDF)](case-study.pdf)**
 
 ## Dataset
 
