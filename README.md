@@ -1,6 +1,7 @@
-
  
 
+ [![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)](https://www.python.org/)
+ ![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white)
  [![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)](https://powerbi.microsoft.com/)
  ![DAX](https://img.shields.io/badge/DAX-0a1628?style=for-the-badge)
  ![Power Query](https://img.shields.io/badge/Power_Query-12263f?style=for-the-badge)
