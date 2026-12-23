@@ -1,4 +1,4 @@
- 
+![Olist Store Analytics header](header.svg)
 
  [![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)](https://www.python.org/)
  ![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white)
@@ -23,9 +23,7 @@ Olist is a Brazilian online marketplace. This project takes its real public data
 
 ## At a glance
 
- 
- 
- 
+![Olist dashboard at a glance](insights.svg)
 
 ## How it was built
 
@@ -44,9 +42,7 @@ Olist is a Brazilian online marketplace. This project takes its real public data
 
 ## The dashboard in motion
 
- 
- 
- 
+![Animated preview of the dashboard](demo.gif)
 
 *An animated pass through every page - each one is broken down in detail below.*
 
@@ -54,32 +50,31 @@ Olist is a Brazilian online marketplace. This project takes its real public data
 
 ### 1. Overview - Summary & Overall Performance
 
- 
+![Overview - Summary and Overall Performance](dash-overview.jpg)
 
 The headline page: total sales ($14M), total orders (113K), average order value ($154.10) and YoY growth (24.88%), with yearly sales and AOV trends, sales by year, and order cancellations by month. Month and payment-type slicers filter the whole page.
 
 ### 2. Customer - Customer Profiling & Revenue Breakdown
 
- 
+![Customer - Customer Profiling and Revenue Breakdown](dash-2.jpg)
 
 Who buys on Olist: 96K customers across 27 states and 4,118 cities. Sales distribution by state (SP leads at $5.0M), average spend per order by state, and the top individual customers by total sales. City and payment-type slicers included.
 
 ### 3. Logistics - Logistics & Delivery Performance
 
- 
+![Logistics - Logistics and Delivery Performance](dash-3.jpg)
 
 The delivery engine: 3K sellers, an average of 6 delivery days and $2.25M freight revenue. Shows how shipping-cost bands affect order volume and how average delivery days vary by state.
 
 ### 4. Product - Product Quality & Payment Behavior
 
- 
+![Product - Product Quality and Payment Behavior](dash-4.jpg)
 
 What sells and how people pay: 33K products in 73 categories with an average review of 4. Top categories by sales, customer payment preferences (credit card dominates at 73.92%), and average spend by installment group.
 
 ## Recognition
 
- 
- 
+![Best Technical Project - 2nd INCO Academy Capstone Project Championship](award-certificate.jpg)
 
  *Best Technical Project - 2nd INCO Academy Capstone Project Championship, July 2026*
  
